@@ -1,5 +1,6 @@
 ## <img src="http://rrwick.github.io/Bandage/images/logo.png" alt="Bandage logo" width="115" height="115" align="middle"> Bandage: Next Generation (Bandage-NG)
-### IMPORTANT: Bandage-NG is a fork of the original Bandage repo. It may contain new features, new bugs and otherwise be not compatible with the Bandage by Ryan Wick. The documentation, instructions, etc. might be incomplete, missed and inaccurate as well
+
+**IMPORTANT: Bandage-NG is a fork of the original Bandage repo. It may contain new features, new bugs and otherwise be not compatible with the Bandage by Ryan Wick. The documentation, instructions, etc. might be incomplete, missed and inaccurate as well**
 
 ***
 
