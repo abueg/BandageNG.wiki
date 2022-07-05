@@ -8,7 +8,7 @@ TODO
 Many items in Bandage have a help icon next to them. Click these to read a description of that part of Bandage.
 
 ## Supported formats
-* GFA1 ([hifiasm](https://github.com/chhylp123/hifiasm), [ABySS](https://github.com/bcgsc/abyss), and other programs)
+* [GFA1.2](https://github.com/GFA-spec/GFA-spec/blob/master/GFA1.md) ([hifiasm](https://github.com/chhylp123/hifiasm), [ABySS](https://github.com/bcgsc/abyss), and other programs)
 * LastGraph ([Velvet](https://www.ebi.ac.uk/~zerbino/velvet/))
 * FASTG ([SPAdes](http://bioinf.spbau.ru/spades), [MEGAHIT](https://github.com/voutcn/megahit))
 * Trinity.fasta ([Trinity](http://trinityrnaseq.github.io/))
