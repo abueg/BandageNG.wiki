@@ -6,7 +6,7 @@
 
 Bandage-NG is a GUI program that allows users to interact with visualizations of the assembly graphs from *de novo* assemblers such as [Velvet](https://www.ebi.ac.uk/~zerbino/velvet/), [SPAdes](http://cab.spbu.ru/software/spades), [MEGAHIT](https://github.com/voutcn/megahit), [hifiasm](https://github.com/chhylp123/hifiasm) and others. By helping users to visualize their assemblies, Bandage-NG allows for a better understanding of the assembly in the graph space, which can facilitate troubleshooting. 
 
-Using Bandage-NG, you can zoom and pan around the graph, extract node sequences or path sequences, and label nodes (*i.e.*, contigs) with their ID, length, depth (automatically loaded from the GFA), or additional information from a CSV file.
+Using Bandage-NG, you can zoom and pan around the graph, extract node sequences or path sequences, and label nodes (*i.e.*, contigs) with their ID, length, depth, GC content (automatically loaded from the GFA), or additional information from a CSV file.
 
 
 Bandage-NG new features:
