@@ -16,3 +16,4 @@ Bandage-NG new features:
 * support for gzipped GFA files
 * [rGFA](https://github.com/lh3/gfatools/blob/master/doc/rGFA.md#the-reference-gfa-rgfa-format) support
 * better memory usage for faster loading and less resource hogging
+* dark colour theme for the UI :sunglasses:
