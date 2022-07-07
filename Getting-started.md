@@ -20,12 +20,12 @@ If you are using IBDA, check out [this tool](https://github.com/rrwick/IDBA-to-G
 
 ## Load a graph
 Load a graph by following these options from the top menu bar: `File > Load graph`
-
-<div style="text-align:center; font-size:12px">
+<p align="center">
     <img src="https://camo.githubusercontent.com/57c65114f7c65dac84dc5d1d8567eb45a7b8f200fb8dd978727a9c7696d7c478/687474703a2f2f72727769636b2e6769746875622e696f2f42616e646167652f696d616765732f77696b692f6c6f61645f67726170682e706e67">
     <br>
-    <a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</a>
-</div>
+    <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
+</p>
+
 
 There are test GFA files available in the [Bandage-NG github repo's inputs folder](https://github.com/asl/BandageNG/tree/dev/tests/inputs): `test_gfa12.gfa`, `test_rgfa.gfa`. These files are included if you downloaded the source code, but may need to be downloaded if you only downloaded the executable binaries.
 
