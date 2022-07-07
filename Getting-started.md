@@ -19,6 +19,7 @@ Many items in Bandage have a help icon next to them. Click these to read a descr
 If you are using IBDA, check out [this tool](https://github.com/rrwick/IDBA-to-GFA) for converting IBDA graph to GFA format.
 
 ## Finding a path by name in a graph
+![BandageNGdocu_animations_SelectPath](https://user-images.githubusercontent.com/48773001/177886396-9024fa9f-97a2-4e62-be38-0de53e2423cd.gif)
 
 
 ## Load a graph
