@@ -47,7 +47,8 @@ Click on any node or edge to select it.
     <br>
     <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
 </p>
-Holding `Ctrl` while clickon on nodes/edges adds them or removes them from the current selection.
+Holding `Ctrl` while clickon on nodes/edges adds them or removes them from the current selection..
+
 <p align="center">
     <img src="https://camo.githubusercontent.com/e35b079239cf0df1422c0408b50c917533c72a414f07e15834c36ffe6ef2389f/687474703a2f2f72727769636b2e6769746875622e696f2f42616e646167652f696d616765732f77696b692f73656c6563745f6e6f6465735f322e676966">
     <br>
@@ -59,3 +60,7 @@ Click and drag to select large numbers of nodes and edges.
     <br>
     <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
 </p>
+### Moving nodes
+Left click and drag on any node to move it. For short nodes, this will move the entire node. For long nodes, this will move the region of the node near the mouse cursor.
+
+Rigth cilck and drag o nany node to move it one piece at a time. This is useful for fine-tuning the shape of a graph or for rotating short nodes.
