@@ -25,19 +25,16 @@ Load a graph by following these options from the top menu bar: `File > Load grap
     <br>
     <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
 </p>
-
-
 There are test GFA files available in the [Bandage-NG github repo's inputs folder](https://github.com/asl/BandageNG/tree/dev/tests/inputs): `test_gfa12.gfa`, `test_rgfa.gfa`. These files are included if you downloaded the source code, but may need to be downloaded if you only downloaded the executable binaries.
 
 
 ## Draw a graph
 Once the graph is loaded, click the `Draw graph` button on the left sidebar to draw the graph to the screen.
-
-<div style="text-align:center; font-size:12px">
+<p align="center">
     <img src="https://camo.githubusercontent.com/8a463b8e1f973b89ae52efbe13819a6da31c6e544b9cf7171b6a14927b87c139/687474703a2f2f72727769636b2e6769746875622e696f2f42616e646167652f696d616765732f77696b692f647261775f67726170682e706e67">
     <br>
-    <a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</a>
-</div>
+    <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
+</p>
 
 This step can take some time depending on the size of the graph. The visual appearance of the layout is seeded based on current time. so the graph may appear different if you redraw it in the future. 
 
@@ -45,24 +42,20 @@ This step can take some time depending on the size of the graph. The visual appe
 Note that on a Mac, the `Command` key (⌘) is used instead of the `Ctrl` key in the below instructions.
 #### Selection
 Click on any node or edge to select it.
-<div style="text-align:center; font-size:12px">
+<p align="center">
     <img src="https://camo.githubusercontent.com/fc5bc35eb4a1f3e5471366b978ecf1bb20e6e548b0f0bbece1a47c8e249c5f7f/687474703a2f2f72727769636b2e6769746875622e696f2f42616e646167652f696d616765732f77696b692f73656c6563745f6e6f6465735f312e676966">
     <br>
-    <a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</a>
-</div>
-
+    <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
+</p>
 Holding `Ctrl` while clickon on nodes/edges adds them or removes them from the current selection.
-
-<div style="text-align:center; font-size:12px">
+<p align="center">
     <img src="https://camo.githubusercontent.com/e35b079239cf0df1422c0408b50c917533c72a414f07e15834c36ffe6ef2389f/687474703a2f2f72727769636b2e6769746875622e696f2f42616e646167652f696d616765732f77696b692f73656c6563745f6e6f6465735f322e676966">
     <br>
-    <a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</a>
-</div>
-
+    <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
+</p>
 Click and drag to select large numbers of nodes and edges.
-
-<div style="text-align:center; font-size:12px">
+<p align="center">
     <img src="https://camo.githubusercontent.com/895f4556c65a1a3d6025f5199def6c4837a5839edcaa8b417ed19eb2df910b0b/687474703a2f2f72727769636b2e6769746875622e696f2f42616e646167652f696d616765732f77696b692f73656c6563745f6e6f6465735f332e676966">
     <br>
-    <a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</a>
-</div>
+    <font size="2"><a href="https://github.com/rrwick/Bandage/wiki/">Image credit: Ryan Wick</font></a>
+</p>
