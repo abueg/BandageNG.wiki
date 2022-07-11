@@ -1,13 +1,8 @@
-Descriptions and images/animations featured here are credited to Ryan Wick from the extensive original Bandage documentation!
-
-## Installation
-### Pre-built binaries
+## Pre-built binaries
 Binaries are available for Linux and MacOS, and versioned releases can be found on the [Bandage-NG releases page](https://github.com/asl/BandageNG/releases).
-### Building from source
-TODO
 
-## In-application help
-Many items in Bandage have a help icon next to them. Click these to read a description of that part of Bandage.
+## Building from source
+TODO
 
 ## Supported formats
 * [GFA1.2](https://github.com/GFA-spec/GFA-spec/blob/master/GFA1.md) ([hifiasm](https://github.com/chhylp123/hifiasm), [ABySS](https://github.com/bcgsc/abyss), and other programs)
