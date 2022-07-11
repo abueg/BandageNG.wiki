@@ -1,5 +1,9 @@
+Descriptions and images/animations featured here are credited to Ryan Wick from the extensive original Bandage documentation!
+
 ## Finding a path by name in a graph
-![moving_scaffold](https://user-images.githubusercontent.com/48773001/178326557-02407079-07b1-4ce6-8f83-58cb048c5c45.gif)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/48773001/178326557-02407079-07b1-4ce6-8f83-58cb048c5c45.gif">
+</p>
 
 Paths (`P` lines in GFA 1.2) represent named ways of walking segments in a graph. An example of a path can be a scaffold that resulted from downstream scaffolding such as Bionano Solve, SALSA2, or yahs. The segments in a path are connected by jumps (`J` lines in GFA 1.2). These are represented in the above animation by dashed red lines†.
 
